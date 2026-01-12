@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Private Profile - {{ data.full_name }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; background:#f7f9fc; color:#333; padding:10px; }
+        .container { max-width:500px; margin:20px auto; background:#fff; padding:20px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); }
+        h2 { color:#0275d8; text-align:center; }
+        .info { margin:12px 0; }
+        .info strong { display:inline-block; width:150px; }
+        a.btn { display:inline-block; margin:10px 5px 0 0; padding:8px 15px; border-radius:6px; text-decoration:none; color:white; }
+        a.edit { background:#5cb85c; }
+        a.delete { background:#d9534f; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Private Profile</h2>
+        <div class="info"><strong>Name:</strong> {{ data.full_name }}</div>
+        <div class="info"><strong>Sex:</strong> {{ data.sex }}</div>
+        <div class="info"><strong>DOB:</strong> {{ data.date_of_birth }}</div>
+        <div class="info"><strong>Height:</strong> {{ data.height }}</div>
+        <div class="info"><strong>Nationality:</strong> {{ data.nationality }}</div>
+        <div class="info"><strong>Email:</strong> {{ data.email }}</div>
+        <div class="info"><strong>Phone:</strong> {{ data.phone_number }}</div>
+        <hr>
+        <h3>Qualifications</h3>
+        <div class="info"><strong>Program:</strong> {{ data.program }}</div>
+        <div class="info"><strong>Institution:</strong> {{ data.institution }}</div>
+        <div class="info"><strong>Academic Level:</strong> {{ data.academic_level }}</div>
+        <div class="info"><strong>Registration No:</strong> {{ data.registration_number }}</div>
+        <div class="info"><strong>Status:</strong> {{ data.status }}</div>
+        <a href="/edit" class="btn edit">✏️ Edit Info</a>
+        <a href="/delete" class="btn delete">❌ Delete Account</a>
+    </div>
+</body>
+</html>

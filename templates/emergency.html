@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emergency Info - {{ data.full_name }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; background:#f7f9fc; color:#333; padding:10px; }
+        .container { max-width: 500px; margin: 20px auto; background:#fff; padding:20px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); }
+        h2 { color: #d9534f; text-align:center; }
+        .info { margin: 12px 0; }
+        .info strong { display:inline-block; width:140px; }
+        img.qr { display:block; margin: 20px auto; width:150px; height:150px; }
+        a.login-btn { display:block; text-align:center; margin-top:20px; background-color:#0275d8; color:white; padding:10px 20px; border-radius:8px; text-decoration:none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>🚑 Emergency Medical Info</h2>
+        <div class="info"><strong>Name:</strong> {{ data.full_name }}</div>
+        <div class="info"><strong>Sex:</strong> {{ data.sex }}</div>
+        <div class="info"><strong>DOB:</strong> {{ data.date_of_birth }}</div>
+        <div class="info"><strong>Height:</strong> {{ data.height }}</div>
+        <div class="info"><strong>Blood Group:</strong> {{ data.blood_group }}</div>
+        <div class="info"><strong>Next of Kin:</strong> {{ data.next_of_kin }}</div>
+        <div class="info"><strong>Contacts:</strong> {{ data.emergency_contacts }}</div>
+        <div class="info"><strong>Preferred Hospital:</strong> {{ data.preferred_hospital }}</div>
+        <img src="{{ qr_path }}" alt="QR Code" class="qr">
+        <a href="/login" class="login-btn">🔒 Login to Private Profile</a>
+    </div>
+</body>
+</html>
